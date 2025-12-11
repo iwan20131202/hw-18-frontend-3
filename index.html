@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Всі 4 завдання</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+      }
+      section {
+        margin-bottom: 40px;
+      }
+      input {
+        margin-right: 10px;
+      }
+      img {
+        display: block;
+        margin-top: 10px;
+        max-width: 300px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Завдання 1 -->
+    <section>
+      <h2>Завдання 1: Зміна тексту кнопки</h2>
+      <input type="text" id="input1" placeholder="Введіть текст" />
+      <button id="button1">Натисни мене</button>
+    </section>
+
+    <!-- Завдання 2 -->
+    <section>
+      <h2>Завдання 2: Зміна зображення</h2>
+      <img
+        id="image2"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDtXrXKwBiC0ZvbQ3uJ0l185AAVVonNTfLtQ&s"
+        alt="Перше зображення"
+      />
+    </section>
+
+    <!-- Завдання 3 -->
+    <section>
+      <h2>Завдання 3: Зміна посилання та alt</h2>
+      <a id="link3" href="https://example.com" target="_blank"
+        >Перейти за посиланням</a
+      >
+      <img id="image3" src="image1.jpg" />
+    </section>
+
+    <!-- Завдання 4 -->
+    <section>
+      <h2>Завдання 4: Зміна першого елемента списку</h2>
+      <ul>
+        <li id="firstItem4">Перший елемент</li>
+        <li>Другий елемент</li>
+        <li>Третій елемент</li>
+      </ul>
+    </section>
+
+    <script>
+      // Завдання 1
+      const button1 = document.getElementById("button1");
+      const input1 = document.getElementById("input1");
+      button1.addEventListener("click", () => {
+        button1.textContent = input1.value;
+      });
+
+      // Завдання 2
+      const image2 = document.getElementById("image2");
+      image2.src =
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpJAJ9BbOs3IprL4nc59U5ukoydsDGt2B8ag&s"; // постав шлях до іншого зображення
+
+      // Завдання 3
+      const link3 = document.getElementById("link3");
+      const image3 = document.getElementById("image3");
+      link3.href = "https://google.com";
+      image3.alt = "Опис нового зображення";
+
+      // Завдання 4
+      const firstItem4 = document.getElementById("firstItem4");
+      firstItem4.textContent = "Новий текст першого елемента";
+    </script>
+  </body>
+</html>
